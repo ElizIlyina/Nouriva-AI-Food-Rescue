@@ -1,0 +1,54 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Node.js
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and build artifacts
+*.log
+build/
+*.egg-info/
+
+# Local review files
+project_structure.txt
+app_current.txt
+approval_final_review.txt
+approval_next_review.txt
+approval_review.txt
+approval_tests_review.txt
+backend_review.txt
+backend_review_2.txt
+workflow_review.txt
+
+# Backups
+*.bak
