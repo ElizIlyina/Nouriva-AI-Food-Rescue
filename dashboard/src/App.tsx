@@ -335,7 +335,7 @@ function App() {
           <div className="hero-copy">
             <div className="hero-eyebrow"><Leaf size={14} /> SMART FOOD REDISTRIBUTION</div>
             <h1>Together against<br />food waste in UAE</h1>
-            <p>Connecting surplus food with communities that need it.</p>
+            <p>Connecting surplus food with communities across the UAE</p>
           </div>
         </section>
 

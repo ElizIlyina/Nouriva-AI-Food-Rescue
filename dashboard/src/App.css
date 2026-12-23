@@ -1,3 +1,4 @@
+
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap");
 
 :root {
@@ -196,9 +197,10 @@ button:disabled {
 
 .dashboard-main {
   min-width: 0;
-  padding: 17px 19px 13px;
+  padding: 12px 19px 13px;
 }
 
+/* HERO BANNER */
 
 .hero {
   position: relative;
@@ -210,14 +212,10 @@ button:disabled {
   overflow: hidden;
   color: #173c2c;
 
-  background:
-    linear-gradient(
-      90deg,
-      rgba(247, 248, 239, 0.18) 0%,
-      rgba(247, 248, 239, 0.05) 45%,
-      transparent 100%
-    ),
-    url("/images/hero-dubai-food.png") center / cover no-repeat;
+  background-image: url("/images/hero-dubai-food.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 
   border: 1px solid #e6e9df;
   border-radius: 15px;
@@ -226,35 +224,43 @@ button:disabled {
 .hero-copy {
   position: relative;
   z-index: 1;
+  width: min(58%, 520px);
+  padding: 10px 0 12px;
 }
 
 .hero-eyebrow {
   display: flex;
   align-items: center;
-  gap: 6px;
-  color: #568b68;
+  gap: 7px;
+  color: #43835d;
   font-size: 11px;
   font-weight: 800;
-  letter-spacing: 1.2px;
+  letter-spacing: 1.6px;
+}
+
+.hero-eyebrow svg {
+  flex-shrink: 0;
 }
 
 .hero h1 {
-  margin: 8px 0 5px;
-  color: #153e2e;
+  margin: 15px 0 12px;
+  color: #123d30;
   font-family: "Manrope", sans-serif;
-  font-size: clamp(21px, 2.1vw, 29px);
+  font-size: clamp(36px, 3vw, 44px);
   font-weight: 800;
-  line-height: 1.12;
-  letter-spacing: -1px;
+  line-height: 1.08;
+  letter-spacing: -1.8px;
 }
 
 .hero-copy p {
+  max-width: 470px;
   margin: 0;
-  color: #63796a;
-  font-size: 13px;
-}
-
-.hero-stats {
+  color: #526d5b;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+}.hero-stats {
   position: relative;
   z-index: 2;
   display: grid;
@@ -1178,7 +1184,9 @@ button:disabled {
 }
 
 @keyframes spin {
-  to { transform: rotate(360deg); }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 /* RESPONSIVE */
@@ -1309,11 +1317,6 @@ button:disabled {
     padding: 15px;
   }
 
-  .hero::after {
-    width: 115px;
-    height: 65px;
-  }
-
   .hero-stats {
     gap: 5px;
   }
@@ -1354,11 +1357,11 @@ button:disabled {
 /* ===== AI FOOD RESCUE: MULTI-PAGE MVP ===== */
 
 .topbar {
-  min-height: 48px;
+  min-height: 32px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 20px;
+  margin-bottom: 6px;
   padding: 0 2px;
 }
 
@@ -1492,10 +1495,25 @@ button:disabled {
   height: 19px;
 }
 
-.overview-icon.green { color: #2d8758; background: #e7f3e8; }
-.overview-icon.mint { color: #438c70; background: #e8f5ef; }
-.overview-icon.amber { color: #b98a35; background: #fff3dc; }
-.overview-icon.coral { color: #bd7664; background: #fbedE8; }
+.overview-icon.green {
+  color: #2d8758;
+  background: #e7f3e8;
+}
+
+.overview-icon.mint {
+  color: #438c70;
+  background: #e8f5ef;
+}
+
+.overview-icon.amber {
+  color: #b98a35;
+  background: #fff3dc;
+}
+
+.overview-icon.coral {
+  color: #bd7664;
+  background: #fbede8;
+}
 
 .overview-card > span {
   display: block;
@@ -1652,10 +1670,25 @@ button:disabled {
   border-radius: 12px;
 }
 
-.workflow-step-icon.green { color: #34865a; background: #eaf5e9; }
-.workflow-step-icon.amber { color: #b48a3b; background: #fff4dc; }
-.workflow-step-icon.blue { color: #638eaa; background: #eaf2f8; }
-.workflow-step-icon.coral { color: #bd7966; background: #fbeee9; }
+.workflow-step-icon.green {
+  color: #34865a;
+  background: #eaf5e9;
+}
+
+.workflow-step-icon.amber {
+  color: #b48a3b;
+  background: #fff4dc;
+}
+
+.workflow-step-icon.blue {
+  color: #638eaa;
+  background: #eaf2f8;
+}
+
+.workflow-step-icon.coral {
+  color: #bd7966;
+  background: #fbeee9;
+}
 
 .workflow-note,
 .settings-info {
@@ -1850,9 +1883,17 @@ button:disabled {
 }
 
 .risk-text.high,
-.risk-text.expired { color: #bd594c; }
-.risk-text.medium { color: #b68b36; }
-.risk-text.low { color: #34865a; }
+.risk-text.expired {
+  color: #bd594c;
+}
+
+.risk-text.medium {
+  color: #b68b36;
+}
+
+.risk-text.low {
+  color: #34865a;
+}
 
 .disclaimer {
   display: flex;
@@ -2153,8 +2194,13 @@ button:disabled {
   font-size: 11px;
 }
 
-.positive-text { color: #34865a; }
-.negative-text { color: #b65c4e; }
+.positive-text {
+  color: #34865a;
+}
+
+.negative-text {
+  color: #b65c4e;
+}
 
 .assistant-mini-result {
   display: flex;
@@ -2217,6 +2263,8 @@ button:disabled {
   font-size: 9px;
 }
 
+/* TABLET */
+
 @media (max-width: 1180px) {
   .food-app {
     grid-template-columns: 145px minmax(0, 1fr) 245px;
@@ -2231,6 +2279,8 @@ button:disabled {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* SMALL TABLET */
 
 @media (max-width: 900px) {
   .food-app,
@@ -2249,7 +2299,17 @@ button:disabled {
   .dashboard-main {
     padding: 14px;
   }
+
+  .hero-copy {
+    width: 65%;
+  }
+
+  .hero h1 {
+    font-size: clamp(26px, 3.5vw, 34px);
+  }
 }
+
+/* MOBILE */
 
 @media (max-width: 620px) {
   .food-app,
@@ -2293,10 +2353,28 @@ button:disabled {
     min-height: 190px;
     padding: 18px;
     background-position: 58% center;
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(247, 248, 239, 0.96) 0%,
+        rgba(247, 248, 239, 0.82) 58%,
+        rgba(247, 248, 239, 0.2) 100%
+      ),
+      url("/images/hero-dubai-food.png");
+  }
+
+  .hero-copy {
+    width: 82%;
+    padding: 8px 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(25px, 7vw, 32px);
   }
 
   .hero-copy p {
     max-width: 220px;
+    font-size: 12px;
   }
 
   .overview-grid,
@@ -2345,20 +2423,59 @@ button:disabled {
   .dashboard-footer {
     flex-direction: column;
   }
+
+  .risk-result {
+    grid-template-columns: 90px minmax(0, 1fr);
+  }
+
+  .risk-circle {
+    width: 83px;
+    height: 83px;
+  }
+
+  .page-stack > .white-card {
+    padding: 14px;
+  }
+
+  .workflow-card {
+    padding: 14px;
+  }
 }
 
-/* Reduce space above the hero banner */
-.topbar {
-  min-height: 32px;
-  margin-bottom: 6px;
-  padding-top: 0;
-  padding-bottom: 0;
-}
+/* EXTRA SMALL SCREENS */
 
-.hero {
-  margin-top: 0 !important;
-}
+@media (max-width: 400px) {
+  .hero {
+    min-height: 185px;
+    padding: 15px;
+  }
 
-.dashboard-main {
-  padding-top: 12px;
+  .hero-copy {
+    width: 90%;
+  }
+
+  .hero h1 {
+    font-size: 25px;
+  }
+
+  .hero-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .overview-grid,
+  .workflow-grid,
+  .assessment-grid {
+    gap: 8px;
+  }
+
+  .approval-area {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .assistant-confirm {
+    margin-left: 8px;
+    margin-right: 8px;
+  }
 }
